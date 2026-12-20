@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#174a35" />
+    <title>Sawa — Kenya, in one place</title>
+    <meta
+      name="description"
+      content="Discover local services, opportunities, stories and places across Kenya."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Sawa home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>Sawa</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#discover">Discover</a>
+        <a href="#opportunities">Opportunities</a>
+        <a href="#stories">Stories</a>
+        <a href="#community">Community</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="location-button" type="button" aria-label="Change location">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-6.1 7-12A7 7 0 1 0 5 9c0 5.9 7 12 7 12Z"/>
+            <circle cx="12" cy="9" r="2.5"/>
+          </svg>
+          <span>Nairobi</span>
+        </button>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-image" role="img" aria-label="A lively Nairobi city street at sunset"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Karibu Kenya</p>
+          <h1>Find what matters<br />around you.</h1>
+
+          <form class="search-box" id="searchForm">
+            <label class="sr-only" for="searchInput">Search Kenya</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search for places, services, jobs..." />
+            <button type="submit">Explore</button>
+          </form>
+
+          <div class="quick-searches" aria-label="Popular searches">
+            <span>Popular:</span>
+            <button type="button" data-search="Jobs">Jobs</button>
+            <button type="button" data-search="Events">Events</button>
+            <button type="button" data-search="Co-working">Co-working</button>
+          </div>
+        </div>
+
+        <div class="weather-card" aria-label="Nairobi weather">
+          <div class="weather-icon" aria-hidden="true">☀</div>
+          <div>
+            <strong>26°</strong>
+            <span>Nairobi</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section" aria-labelledby="categoryTitle">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Made for your everyday</p>
+            <h2 id="categoryTitle">Explore Kenya</h2>
+          </div>
+          <button class="arrow-button" type="button" aria-label="View all categories">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <img src="assets/visit.svg" alt="A safari landscape" />
+            <div class="card-shade"></div>
+            <div class="category-card-copy">
+              <span class="category-number">01</span>
+              <h3>Visit</h3>
+              <p>Getaways, wildlife & hidden gems</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="assets/living.svg" alt="Nairobi city buildings" />
+            <div class="card-shade"></div>
+            <div class="category-card-copy">
+              <span class="category-number">02</span>
+              <h3>Living</h3>
+              <p>Homes, movers & neighbourhood guides</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="assets/work.svg" alt="People working together" />
+            <div class="card-shade"></div>
+            <div class="category-card-copy">
+              <span class="category-number">03</span>
+              <h3>Work</h3>
+              <p>Jobs, learning & business services</p>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="assets/community.svg" alt="Friends enjoying time together" />
+            <div class="card-shade"></div>
+            <div class="category-card-copy">
+              <span class="category-number">04</span>
+              <h3>Community</h3>
+              <p>Events, groups & local causes</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-strip" id="opportunities">
+        <div class="feature-copy">
+          <p class="section-kicker">Nairobi, this week</p>
+          <h2>Good things are happening.</h2>
+        </div>
+        <div class="feature-list">
+          <article>
+            <span class="feature-label">Job fair</span>
+            <h3>East Africa Tech Careers</h3>
+            <p>Saturday · 10:00 AM · KICC</p>
+            <button type="button">View event <span>↗</span></button>
+          </article>
+          <article>
+            <span class="feature-label">Community</span>
+            <h3>Ngong Road clean-up</h3>
+            <p>Sunday · 8:30 AM · Ngong Forest</p>
+            <button type="button">Join in <span>↗</span></button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <button class="menu-close" type="button" aria-label="Close menu">×</button>
+      <nav aria-label="Mobile navigation">
+        <a href="#discover">Discover</a>
+        <a href="#opportunities">Opportunities</a>
+        <a href="#stories">Stories</a>
+        <a href="#community">Community</a>
+      </nav>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

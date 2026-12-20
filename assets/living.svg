@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a7b8ad"/><stop offset="1" stop-color="#e1d1b2"/></linearGradient></defs>
+  <rect width="600" height="700" fill="url(#sky)"/>
+  <g fill="#5d7567">
+    <rect x="20" y="270" width="140" height="430"/><rect x="180" y="170" width="110" height="530"/><rect x="310" y="250" width="270" height="450"/>
+  </g>
+  <g fill="#d3d5bb">
+    <rect x="42" y="310" width="32" height="55"/><rect x="94" y="310" width="32" height="55"/><rect x="42" y="390" width="32" height="55"/><rect x="94" y="390" width="32" height="55"/>
+    <rect x="200" y="210" width="25" height="45"/><rect x="245" y="210" width="25" height="45"/><rect x="200" y="280" width="25" height="45"/><rect x="245" y="280" width="25" height="45"/>
+  </g>
+  <g fill="#e2a877"><rect x="350" y="300" width="55" height="70"/><rect x="430" y="300" width="55" height="70"/><rect x="510" y="300" width="55" height="70"/><rect x="350" y="400" width="55" height="70"/><rect x="430" y="400" width="55" height="70"/><rect x="510" y="400" width="55" height="70"/></g>
+  <path d="M0 610Q300 520 600 610V700H0z" fill="#375441"/>
+</svg>
